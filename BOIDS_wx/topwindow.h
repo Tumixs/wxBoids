@@ -21,6 +21,7 @@ public:
 
 	/// window functions e.g event handlers
 	void showLog(wxCommandEvent& evt);
+	void processEvents(wxKeyEvent& evt);
 };
 
 #endif
